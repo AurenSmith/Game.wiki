@@ -2,6 +2,7 @@
 Core Functionality / Mechanisms
 
 **[the ban hammer]**
+
 Obtained after defeating an anti-cheat bot, a powerful strike capable of deleting objects, or eradicating limbs from large enemies.
 **[hacking stations]**
 These will be the equivalent of an “upgrade bench” granting the player new abilities for themselves and their weapons.
