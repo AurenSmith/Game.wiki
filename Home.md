@@ -1,8 +1,8 @@
-[Prototype] - Documentation
+### [Prototype] - Documentation
 CS201.1 ASSESSMENT 1 | 270174859
 
 
-**Project Parameters**
+# Project Parameters
 Project Duration: Start [13/03/2023] Finish [26/03/2023]
 Alpha Due: 26/03/2023
 Engine: Unity
